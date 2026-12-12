@@ -188,6 +188,8 @@ After the HTML is generated and format/link/dedup checks pass, you **MUST** run 
 
 **Record**: write the audit result into the run directory (problems found, entries changed, items kept) and include a one-line summary in the final report.
 
+**Dependency (not bundled)**: this gate requires the `chinese-pos-expression-audit` skill to be installed separately under the agent's skills directory (e.g. `~/.trae-cn/skills/chinese-pos-expression-audit/`). It is deliberately NOT included in this repository. Upstream is `ditingdapeng/ThinkingLearning`, path `chinese-pos-expression-audit/`; its README states 「个人学习使用」 with no LICENSE file, and its `references/` are organized from 李笑来写作课六讲的转写稿. Redistributing either part in this public repo would exceed that permission, so do not copy it here. If the skill is missing, install it locally first; never skip the gate and never push — report the missing dependency instead.
+
 ## WeChat Push Specification
 
 ### Parameters
@@ -295,6 +297,7 @@ After generating content, verify:
 - [ ] Footer section present
 - [ ] **Expression audit gate passed**: `chinese-pos-expression-audit` run over trends + every entry's Chinese fields; all high-impact collocation problems fixed
 - [ ] Audit fixes written back into the generator script and HTML rebuilt; format/link/dedup checks re-run and still pass
+- [ ] `chinese-pos-expression-audit` installed locally (if missing: install first, never skip the gate or push)
 - [ ] Title format: `BMS 算法追踪 YYYY-MM-DD`
 - [ ] Cover image: deep blue, two lines of text
 - [ ] Push encoding: `ensure_ascii=False` + `charset=utf-8`

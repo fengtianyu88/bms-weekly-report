@@ -243,6 +243,7 @@ HTML 生成并通过上面所有检查后，必须调用 `chinese-pos-expression
 - 改法回写生成脚本并重建 HTML，重跑格式、链接、去重检查。
 - 判定：高影响搭配问题（会让读者误解关系或把结论写强）全部处理完即通过；纯措辞偏好记为「建议保留」，不阻塞推送。
 - 审查结论（问题数、已改条目、保留项）写入当次目录，并在汇报中说明。
+- 依赖：门禁依赖单独安装的 `chinese-pos-expression-audit` 技能（默认在 `~/.trae-cn/skills/chinese-pos-expression-audit/`），本仓库不分发该技能。上游为 `ditingdapeng/ThinkingLearning` 的 `chinese-pos-expression-audit/`，README 仅声明「个人学习使用」且无 LICENSE 文件，`references/` 整理自李笑来写作课六讲的转写稿，因此不复制进本仓库。技能缺失时先本地安装，不得跳过门禁，也不得推送，应向用户说明缺少依赖。
 
 ---
 
